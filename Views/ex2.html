@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Morales - HW  - Exercise </title>
+</head>
+<link rel="stylesheet" href="../CSS/style.css">
+
+<h1>Open Console</h1>
+
+<body>
+    <h1>Visited Countries Form</h1>
+
+    <form id="travelForm">
+        <label for="name">Your Name:</label>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <div id="countriesContainer">
+            <h3>Countries Visited</h3>
+            <div class="country">
+                <label>Country:</label>
+                <input type="text" class="countryName" required>
+                <label>Year:</label>
+                <input type="number" class="countryYear" required>
+            </div>
+        </div>
+
+        <button type="button" id="addCountryBtn">Add Another Country</button><br><br>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+<script src="../public/ex2.js"></script>
+
+</html>

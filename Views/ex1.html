@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Morales HW 8b - Exercise 1</title>
+</head>
+<link rel="stylesheet" href="../CSS/style.css">
+
+<body>
+    <h1>Sample Form</h1>
+    <form action="FormDataServlet" method="post">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="paymentType">Payment Type:</label><br><br>
+        <input type="radio" id="paymentTypeCash" name="paymentType" value="cash" required>
+        <label for="paymentTypeCash">Cash</label><br>
+        <input type="radio" id="paymentTypeCredit" name="paymentType" value="credit">
+        <label for="paymentTypeCredit">Credit Card</label><br>
+        <input type="radio" id="paymentTypeGooglePay" name="paymentType" value="googlePay">
+        <label for="paymentTypeGooglePay">Google Pay</label><br>
+        <input type="radio" id="paymentTypeApplePay" name="paymentType" value="applePay">
+        <label for="paymentTypeApplePay">Apple Pay</label><br>
+        </select><br><br>
+
+        <label for="specialPromotions">Sign me up for special promotions:</label>
+        <input type="checkbox" id="specialPromotions" name="specialPromotions"><br><br>
+
+        <label for="preferredLocation">Preferred Location:</label>
+        <select id="locationDropdown" name="locationDropdown">
+            <option value="">Select...</option>
+            <option value="losAngeles">Los Angeles</option>
+            <option value="orangeCounty">Orange County</option>
+            <option value="riverside">Riverside</option>
+            <option value="sanDiego">San Diego</option>
+        </select>
+        <br><br>
+
+        <table id="formDataTable">
+            <tr>
+                <th>Key</th>
+                <th>Value</th>
+            </tr>
+        </table>
+        <br>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+<script src="../public/ex1.js"></script>
+
+</html>

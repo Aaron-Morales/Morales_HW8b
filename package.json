@@ -1,0 +1,23 @@
+{
+  "name": "morales_hw8b",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Aaron-Morales/Morales_HW8b#readme",
+  "bugs": {
+    "url": "https://github.com/Aaron-Morales/Morales_HW8b/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Aaron-Morales/Morales_HW8b.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "package": "^1.0.1"
+  }
+}
